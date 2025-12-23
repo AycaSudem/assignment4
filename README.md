@@ -2,7 +2,7 @@
 
 
 
-\## 📁 File Organization
+\## File Organization
 
 \- `index.html`: Basic structure with button, status, and task container.
 
@@ -16,7 +16,7 @@
 
 
 
-\## 🧠 Challenges Faced
+\## Challenges Faced
 
 1\. \*\*Immutability discipline\*\* — Ensuring no array/object mutation required careful use of spread operators and `map`/`filter`.
 
@@ -28,5 +28,5 @@
 
 
 
-✅ All requirements met using only vanilla ES6+ JavaScript and DOM APIs.
+ All requirements met using only vanilla ES6+ JavaScript and DOM APIs.
 
